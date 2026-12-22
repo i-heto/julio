@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julio — تحميل تطبيق الرسم والتلوين والمدفأة | أندرويد</title>
+<meta name="description" content="حمّل Julio لأندرويد: مساحة هادئة للرسم والتلوين، 500 صفحة تلوين في 10 تصنيفات، تلوين بالأرقام، معرض للرسمات، ومدفأة تعمل بصوت المطر. مجاني ويعمل بدون إنترنت.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julio — مساحتك الهادية للرسم والتلوين">
+<meta property="og:description" content="500 صفحة تلوين في 10 تصنيفات، رسم بحرية، ومدفأة بصوت المطر. تحميل مباشر لأندرويد.">
+<meta property="og:image" content="/assets/icon.png">
+<meta name="theme-color" content="#FBF6F0">
+<link rel="icon" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<style>
+@font-face{font-family:'Tajawal';src:url('/assets/fonts/Tajawal-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Tajawal';src:url('/assets/fonts/Tajawal-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Tajawal';src:url('/assets/fonts/Tajawal-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Amiri';src:url('/assets/fonts/Amiri-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{
+  --bg:#FBF6F0; --card:#FFFFFF; --ink:#241A14; --muted:#7A6A5E; --line:#EDE3D8;
+  --accent:#D97B33; --accent-dark:#B9611F; --accent-soft:#FBEEE1; --deep:#2B1D16;
+  --shadow:0 1px 2px rgba(36,26,20,.06), 0 8px 24px rgba(36,26,20,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.92);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.brand img{width:28px;height:28px;border-radius:8px}
+.brand small{display:block;font-weight:400;font-size:11px;color:var(--muted);line-height:1}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:11px 20px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 6px 16px rgba(217,123,51,.28);transition:transform .12s ease, background .2s ease}
+.btn:hover{background:var(--accent-dark)}
+.btn:active{transform:scale(.98)}
+.btn.small{padding:8px 16px;font-size:13px;box-shadow:none}
+/* hero */
+.hero{display:flex;gap:22px;align-items:center;padding:30px 0 8px;flex-wrap:nowrap}
+.hero .txt{flex:1;min-width:0}
+.hero .icon{width:104px;height:104px;border-radius:26px;box-shadow:var(--shadow);flex:0 0 auto;background:#fff}
+.hero h1{font-family:'Amiri',serif;font-size:40px;line-height:1.2;margin:0}
+.hero .dev{color:var(--accent-dark);font-weight:500;font-size:14px;margin-top:2px}
+.hero p.tag{color:var(--muted);font-size:15px;margin:6px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:10px;padding:6px 12px;font-size:13px;font-weight:500}
+/* install panel */
+.install{margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.install .big{font-size:17px;padding:15px 34px}
+.install .meta{font-size:13px;color:var(--muted);line-height:1.6}
+.install .meta b{color:var(--ink);font-weight:700}
+/* shots */
+.shots{display:flex;gap:14px;overflow-x:auto;padding:24px 0 6px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots::-webkit-scrollbar{height:8px}
+.shots::-webkit-scrollbar-thumb{background:#E3D6C8;border-radius:8px}
+.shots figure{margin:0;flex:0 0 auto;scroll-snap-align:center}
+.shots img{height:440px;width:auto;border-radius:18px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);display:block}
+@media(max-width:600px){.shots img{height:360px}}
+/* sections */
+section{margin:34px 0}
+h2{font-size:21px;margin:0 0 14px;font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.desc p{margin:0 0 12px;color:#3B2C22;font-size:15.5px}
+.desc h3{font-size:16px;margin:20px 0 8px;color:var(--ink)}
+.desc ul{margin:0 0 4px;padding-inline-start:20px;color:#3B2C22;font-size:15.5px}
+.desc li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.cat{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--accent-soft);border-radius:12px;padding:11px 14px;font-size:14px}
+.cat span{color:var(--accent-dark);font-weight:700;font-size:13px;white-space:nowrap}
+.new li{margin-bottom:8px}
+table.info{width:100%;border-collapse:collapse;font-size:14.5px}
+table.info td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.info tr:last-child td{border-bottom:0}
+table.info td:first-child{color:var(--muted);width:38%}
+table.info td:last-child{font-weight:500}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{position:relative;padding-inline-start:44px;margin-bottom:14px;font-size:15px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 40px;color:var(--muted);font-size:13px;display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.dl-floating{position:fixed;inset-inline:14px;bottom:14px;display:none;z-index:30}
+@media(max-width:720px){
+  .hero h1{font-size:30px}
+  .hero{gap:14px;padding-top:18px}
+  .hero .icon{width:76px;height:76px;border-radius:20px}
+  .hero p.tag{font-size:13.5px}
+  .chips{gap:6px;margin-top:10px}
+  .chip{padding:5px 10px;font-size:12px}
+  .install .big{width:100%}
+  .dl-floating{display:block}
+  .dl-floating .btn{width:100%;padding:15px;font-size:16px}
+  body{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><img src="/assets/icon.png" alt="Julio"><span>Julio<small>تحميل التطبيق</small></span></div>
+  <div class="spacer"></div>
+  <a class="btn small" href="/Julio-2.5.apk" download>تحميل</a>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <img class="icon" src="/assets/icon.png" alt="أيقونة تطبيق Julio">
+    <div class="txt">
+      <h1>Julio</h1>
+      <div class="dev">چوليا</div>
+      <p class="tag">مساحتك الهادية للرسم والتلوين</p>
+      <div class="chips">
+        <span class="chip">مجاني</span>
+        <span class="chip">يعمل بدون إنترنت</span>
+        <span class="chip">500 صفحة تلوين</span>
+        <span class="chip">أندرويد</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="install">
+    <a class="btn big" href="/Julio-2.5.apk" download>تحميل Julio 2.5 — 2.9 ميجابايت</a>
+    <div class="meta">
+      <b>الإصدار 2.5</b> (build 17) · محدَّث في <b>10 ديسمبر 2026</b><br>
+      ملف APK مباشر من الموقع الرسمي · بدون إعلانات ولا مشتريات داخلية
+    </div>
+  </div>
+
+  <div class="shots">
+    <figure><img src="/screenshots/01-home.png" alt="الشاشة الرئيسية لتطبيق Julio" loading="lazy"></figure>
+    <figure><img src="/screenshots/02-rasm.png" alt="شاشة الرسم في تطبيق Julio" loading="lazy"></figure>
+    <figure><img src="/screenshots/03-talween.png" alt="شاشة التلوين في تطبيق Julio" loading="lazy"></figure>
+    <figure><img src="/screenshots/04-mafaa.png" alt="شاشة المدفأة بصوت المطر في تطبيق Julio" loading="lazy"></figure>
+  </div>
+
+  <section>
+    <h2>عن هذا التطبيق</h2>
+    <div class="card desc">
+      <p>Julio مساحة هادئة تجمع ثلاث أدوات في تطبيق واحد: دفتر رسم حرّ، ومكتبة من خمسِ مئة صفحة تلوين جاهزة، ومدفأة دافئة تعمل بصوت المطر. صُمّم التطبيق ليكون مكانًا للاسترخاء والتركيز، بعيدًا عن الإشعارات والضجيج.</p>
+
+      <h3>الرسم</h3>
+      <ul>
+        <li>قلم وفرشاة وألوان وممحاة، مع التحكم في حجم القلم.</li>
+        <li>ملصقات وأشكال جاهزة، وتراجع عن آخر خطوة.</li>
+        <li>حفظ الرسمة في المعرض، أو مشاركتها، أو تصديرها بخلفية شفافة بصيغة PNG.</li>
+      </ul>
+
+      <h3>التلوين</h3>
+      <ul>
+        <li>500 صفحة تلوين موزعة على عشرة تصنيفات، خمسون صفحة لكل تصنيف.</li>
+        <li>وضع «التلوين بالأرقام» لمن يريد أن يبدأ بخطوات واضحة.</li>
+        <li>مشاركة أي صفحة مع من تحب، وفتح صورك الخاصة للتلوين.</li>
+      </ul>
+
+      <h3>المدفأة</h3>
+      <ul>
+        <li>مشهد مدفأة متحرك مع صوت نار وصوت مطر بثلاث درجات: هادئ، متوسط، وغزير.</li>
+        <li>أصوات إضافية: غابة، بحر، وموسيقى.</li>
+        <li>مؤقّت استرخاء 5 أو 10 أو 20 دقيقة، يعمل مع الرسم والتلوين في الوقت نفسه.</li>
+      </ul>
+
+      <h3>تفاصيل صغيرة تفرق</h3>
+      <ul>
+        <li>يعمل التطبيق بالكامل بدون إنترنت، ولا يحتاج إلى حساب أو تسجيل.</li>
+        <li>تذكير مسائي اختياري برسمة اليوم، وتحدّي عشر دقائق يوميًا.</li>
+        <li>حفظ كل الرسمات على جهازك وحده.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>تصنيفات التلوين</h2>
+    <div class="card">
+      <div class="grid">
+        <div class="cat">ماندالا ونقوش<span>50</span></div>
+        <div class="cat">زخارف نباتية<span>50</span></div>
+        <div class="cat">خط عربي ديني<span>50</span></div>
+        <div class="cat">حكم وأمثال<span>50</span></div>
+        <div class="cat">مناظر<span>50</span></div>
+        <div class="cat">وجوه وعيون<span>50</span></div>
+        <div class="cat">طعام وحلويات<span>50</span></div>
+        <div class="cat">سماء وفضاء<span>50</span></div>
+        <div class="cat">معالم مصر<span>50</span></div>
+        <div class="cat">فوانيس رمضان<span>50</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ما الجديد في الإصدار 2.5</h2>
+    <div class="card desc new">
+      <ul>
+        <li>اسم حزمة التطبيق بقى <span dir="ltr">com.julia.julio</span>.</li>
+        <li>لو عندك نسخة قديمة مثبّتة، النسخة دي بتتثبّت جنبها كتطبيق منفصل، والبيانات المحفوظة جوه القديمة مش بتتنقل تلقائيًا.</li>
+        <li>ومن الإصدار 2.4: صف التصنيفات في شاشة التلوين بقى بيتسحب وكل الـ10 ظاهرين، بدل ما كان بيبان منه 4 بس.</li>
+        <li>ومن الإصدارات السابقة: عدم تكرار شاشة التلوين عند الانتقال بين التصنيفات، واستقرار التنقل بين الرئيسية والرسم والتلوين والمدفأة.</li>
+        <li>مكتبة التلوين كاملة: 500 صفحة في 10 تصنيفات، بينها فوانيس رمضان.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>بيانات التطبيق</h2>
+    <div class="card">
+      <table class="info">
+        <tr><td>الإصدار</td><td>2.5 (build 17)</td></tr>
+        <tr><td>تاريخ التحديث</td><td>10 ديسمبر 2026</td></tr>
+        <tr><td>حجم الملف</td><td>2.9 ميجابايت (3,012,447 بايت)</td></tr>
+        <tr><td>اسم الحزمة</td><td dir="ltr" style="text-align:right">com.julia.julio</td></tr>
+        <tr><td>يتطلب</td><td>أندرويد 7.0 أو أحدث</td></tr>
+        <tr><td>الفئة</td><td>رسم وتصميم</td></tr>
+        <tr><td>المطوّر</td><td>چوليا</td></tr>
+        <tr><td>السعر</td><td>مجاني، بدون إعلانات ولا مشتريات داخلية</td></tr>
+        <tr><td>الإنترنت</td><td>لا يحتاج اتصالًا للتشغيل</td></tr>
+        <tr><td>بصمة الملف (SHA-256)</td><td dir="ltr" style="text-align:right;font-size:11.5px;word-break:break-all;font-family:ui-monospace,monospace">c18dd803ed16f3db88714d3228984e5f56dc55e13109fc07095aab8f174f3fe4</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>طريقة التثبيت</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>اضغط زر التحميل في الأعلى، وانتظر حتى ينتهي تنزيل ملف <span dir="ltr">Julio-2.5.apk</span>.</li>
+        <li>افتح الملف من إشعار التنزيل أو من مجلد «التنزيلات» في هاتفك.</li>
+        <li>إذا ظهرت رسالة تحذير، اختر «السماح من هذا المصدر» ثم «تثبيت». التطبيق لا يطلب أي صلاحية خطيرة.</li>
+      </ol>
+      <p class="note">التطبيق موقّع ومطابق للبصمة المذكورة أعلاه. إن أردت التحقق من الملف قبل التثبيت، قارن بصمة SHA-256 للملف الذي نزّلته.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div>Julio · تطبيق أندرويد من چوليا</div>
+    <div>© چوليا 2026</div>
+  </footer>
+</main>
+
+<div class="dl-floating"><a class="btn" href="/Julio-2.5.apk" download>تحميل Julio 2.5 — 2.9 ميجابايت</a></div>
+</body>
+</html>

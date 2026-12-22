@@ -1,0 +1,101 @@
+[
+ {
+  "url": "https://julio.cc.cd/",
+  "status": 200,
+  "path": "index.html",
+  "bytes": 14895,
+  "sha256": "a1987db971e735f7da3ab9fb6e5c0e1e73fbe5592786d8850c19775ca3e346b0",
+  "content_type": "text/html",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/assets/icon.png",
+  "status": 200,
+  "path": "assets/icon.png",
+  "bytes": 22775,
+  "sha256": "4dfab55eac67288f66a2b98147a619312623a85589e8830393cb70fb41671ccf",
+  "content_type": "image/png",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/Julio-2.5.apk",
+  "status": 200,
+  "path": "Julio-2.5.apk",
+  "bytes": 3012447,
+  "sha256": "c18dd803ed16f3db88714d3228984e5f56dc55e13109fc07095aab8f174f3fe4",
+  "content_type": "application/vnd.android.package-archive",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/screenshots/01-home.png",
+  "status": 200,
+  "path": "screenshots/01-home.png",
+  "bytes": 173818,
+  "sha256": "904b6d0b3a8c318100f1f3ef218bc4fc0fc031ae99ed04ad1a34b754b4fc64f4",
+  "content_type": "image/png",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/screenshots/02-rasm.png",
+  "status": 200,
+  "path": "screenshots/02-rasm.png",
+  "bytes": 81923,
+  "sha256": "9ba6a6af636e3089cfecae58a3a702eec2f0424e476f03150f666697848bfc54",
+  "content_type": "image/png",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/screenshots/03-talween.png",
+  "status": 200,
+  "path": "screenshots/03-talween.png",
+  "bytes": 157113,
+  "sha256": "8af956b6a3aebe259ffc764370f93fa3da0f7575f8c84eed7c422c1444f2af92",
+  "content_type": "image/png",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/screenshots/04-mafaa.png",
+  "status": 200,
+  "path": "screenshots/04-mafaa.png",
+  "bytes": 247475,
+  "sha256": "38fa1c367e3d505def922a74ce1c5d197194a6231ba20a97c2c107d6f1521571",
+  "content_type": "image/png",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/assets/fonts/Tajawal-Regular.ttf",
+  "status": 200,
+  "path": "assets/fonts/Tajawal-Regular.ttf",
+  "bytes": 60364,
+  "sha256": "6882892da3e03527d5db2bbab3b48bde6ef2e878a43f522d1a4eebda90010a19",
+  "content_type": "font/ttf",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/assets/fonts/Tajawal-Medium.ttf",
+  "status": 200,
+  "path": "assets/fonts/Tajawal-Medium.ttf",
+  "bytes": 62280,
+  "sha256": "1ff8bd943a261c9dd7906bdb1993cab87b6d925a7fb5f848cdb51ed301531090",
+  "content_type": "font/ttf",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/assets/fonts/Tajawal-Bold.ttf",
+  "status": 200,
+  "path": "assets/fonts/Tajawal-Bold.ttf",
+  "bytes": 59988,
+  "sha256": "0342ab6b74b6bd1b4b5bf7beda45a9734a2b3147a31e8a3a45b6a3417a52d9d7",
+  "content_type": "font/ttf",
+  "cache": null
+ },
+ {
+  "url": "https://julio.cc.cd/assets/fonts/Amiri-Bold.ttf",
+  "status": 200,
+  "path": "assets/fonts/Amiri-Bold.ttf",
+  "bytes": 413480,
+  "sha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827",
+  "content_type": "font/ttf",
+  "cache": null
+ }
+]
